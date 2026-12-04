@@ -2,7 +2,7 @@
 
 pkgname=python-fonttools
 _pyname=${pkgname#python-}
-pkgver=4.69.0
+pkgver=4.69.1
 pkgrel=1
 pkgdesc='A library to manipulate font files from Python'
 url="https://github.com/fonttools/$_pyname"
@@ -32,7 +32,7 @@ optdepends=('python-brotli: to compress/decompress WOFF 2.0 web fonts'
             'python-zopfli: faster backend fom WOFF 1.0 web fonts compression')
 _archive="$_pyname-$pkgver"
 source=("$url/archive/$pkgver/$_archive.tar.gz")
-sha256sums=('7246a88c40214ccbf91de2f9a92377883a781f204aaa106d45b426781968142c')
+sha256sums=('4197911d57815db7204826d275fbc3af8d6dd676930ace00fd8e7b988e2eb2f7')
 
 build() {
 	cd "$_archive"
