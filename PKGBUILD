@@ -1,7 +1,7 @@
 # Maintainer: Yukari Chiba <i@0x7f.cc>
 
 pkgname=python-cryptography
-pkgver=50.0.2
+pkgver=51.0.0
 pkgrel=1
 pkgdesc="A package designed to expose cryptographic recipes and primitives to Python developers"
 arch=('x86_64' 'aarch64' 'riscv64' 'loongarch64')
@@ -12,7 +12,7 @@ makedepends=('git' 'python-setuptools-rust' 'python-build' 'python-installer' 'p
 checkdepends=('python-pytest' 'python-iso8601' 'python-pretend'
 	      'python-hypothesis' 'python-pytz' 'python-certifi')
 source=("git+https://github.com/pyca/cryptography.git#tag=$pkgver")
-sha256sums=('9f210c06287d6babe5f1d1b6d3a991dc395a1a4cef4e2278653af10afe53803a')
+sha256sums=('677159168521c87e758bf811a4560af44075727a48ce4ab5dc350b6ede662676')
 
 prepare() {
   cd cryptography
