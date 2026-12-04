@@ -1,7 +1,7 @@
 # Maintainer: Yukari Chiba <i@0x7f.cc>
 
 pkgname=python-filelock
-pkgver=4.0.10
+pkgver=4.2.0
 pkgrel=1
 pkgdesc="A platform independent file lock"
 url="https://github.com/benediktschmitt/py-filelock"
@@ -17,7 +17,7 @@ makedepends=('git' 'python-build' 'python-installer' 'python-hatchling' 'python-
 #  'python-virtualenv'
 #)
 source=("git+https://github.com/benediktschmitt/py-filelock.git#tag=$pkgver")
-sha512sums=('e9abd998f6d9e98c488631e33bda57906dd7f21d62b7834111229c5742851081c82902b5ed8f3a54fea34cf98ad804c49f0d676c12db306545b417f95a7ba999')
+sha512sums=('ff9c98d658d5d1dcfcd9d9518d92de28c88ef7f08b41a17a4645a54425aa31722853d8a1c6fa0a9bc68ece0de6fa2dbd8c7dd634730756479acbc1e9373694b0')
 
 build() {
   cd py-filelock
