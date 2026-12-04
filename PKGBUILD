@@ -1,7 +1,7 @@
 # Maintainer: Yukari Chiba <i@0x7f.cc>
 
 pkgname=python-soupsieve
-pkgver=4.1.3
+pkgver=4.1.4
 pkgrel=1
 pkgdesc='A CSS4 selector implementation for Beautiful Soup'
 arch=('any')
@@ -21,7 +21,7 @@ checkdepends=(
   'python-lxml'
 )
 source=("$pkgname::git+$url#tag=$pkgver")
-sha256sums=('0a5a5e274d3cda50dbe84df3a88019f68f4fda7cdb45ec994bad755452d1f4af')
+sha256sums=('2e9b244589b9f9b259649c465e4b0da291968c936618409141c3424163d9399d')
 
 build() {
   cd "$pkgname"
