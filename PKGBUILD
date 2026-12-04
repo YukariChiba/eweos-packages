@@ -1,7 +1,7 @@
 # Maintainer: Yukari Chiba <i@0x7f.cc>
 
 pkgname=python-lxml
-pkgver=6.1.3
+pkgver=6.2.1
 pkgrel=1
 pkgdesc="Python3 binding for the libxml2 and libxslt libraries"
 arch=(x86_64 aarch64 riscv64 loongarch64)
@@ -16,7 +16,7 @@ makedepends=('python-setuptools' 'python-pygments' 'cython')
 # FIXME: missing dependencies
 #checkdepends=('python-cssselect' 'python-html5lib' 'python-beautifulsoup4')
 source=("https://github.com/lxml/lxml/archive/lxml-$pkgver.tar.gz")
-sha512sums=('e18963c88d4aae8fba06c7d5d5c8364263eeb3cf8a3f27ea14e1262c6e84449786e5646408066003c1681191001d35bbc766eda7886093903c2777d30d6f82c9')
+sha512sums=('601fe29253a428cc988374db5864d0b7bc7afc401fbf4a435f8f8a4e396b4ec3e779ecd21ffff912aa78b9efe6cd6a016552d5038ca22ecbd122ecf8d64209e3')
 
 prepare() {
   mv lxml-lxml-$pkgver lxml-$pkgver
