@@ -17,7 +17,8 @@ makedepends=(
 )
 provides=(libxkbcommon.so libxkbregistry.so)
 depends=(libxml2 xkeyboard-config)
-checkdepends=(weston)
+# weston's headless backend links libpango
+checkdepends=(weston pango)
 source=("https://github.com/xkbcommon/libxkbcommon/archive/refs/tags/xkbcommon-${pkgver}.tar.gz")
 sha256sums=('b50339154ec5351fe985cfa874cd3367e1e656b2688a1f23f3ed856fbb94d6f2')
 
