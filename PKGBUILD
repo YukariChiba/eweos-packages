@@ -2,7 +2,7 @@
 
 pkgname=telegram-desktop
 pkgver=7.1.3
-pkgrel=5
+pkgrel=6
 pkgdesc='Official Telegram Desktop client'
 url='https://desktop.telegram.org/'
 arch=(x86_64 aarch64 loongarch64)
@@ -24,6 +24,11 @@ source=("https://github.com/telegramdesktop/tdesktop/releases/download/v$pkgver/
 sha256sums=('92facc0dd84736210190ddd04bb5ba93cc36af878d08f55a65272b901401f2fe'
             '95da0cdae15b90abe54117499187c66380e5bed6ef760f11e01ce94ee44b4508'
             '19cdd86b87ea3e756ea0f5872f2bad15efb3e458f335bd47a1c33b99017d8426')
+
+# avoid dotprod extension on aarch64
+if [[ "$CARCH" == "aarch64" ]]; then
+  options+=('!lto')
+fi
 
 prepare() {
 	_patch_ "tdesktop-$pkgver-full"
